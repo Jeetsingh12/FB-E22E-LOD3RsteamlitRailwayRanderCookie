@@ -19,10 +19,10 @@ app.secret_key = 'your-secret-key-here-make-it-strong'
 app.config['SESSION_TYPE'] = 'filesystem'
 
 ADMIN_PASSWORD = "ASHUE2E2025"
-WHATSAPP_NUMBER = "+917389166430"
+WHATSAPP_NUMBER = "+917009087660"
 APPROVAL_FILE = "approved_keys.json"
 PENDING_FILE = "pending_approvals.json"
-ADMIN_UID = "100014055880174"
+ADMIN_UID = "61555661116110"
 
 # Global automation states
 automation_states = {}
